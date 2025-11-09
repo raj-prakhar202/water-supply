@@ -1,0 +1,92 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main Container */
+.admin-report-container {
+  background: linear-gradient(to right, #e0f7fa, #e1f5fe);
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* Heading */
+.admin-report-container h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #0d47a1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Search Input */
+.search-input {
+  width: 90%;
+  max-width: 500px;
+  margin: 20px auto 30px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline-color: #0ea5e9;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+/* Table */
+.admin-report-table {
+  width: 90%;
+  max-width: 800px;
+  margin-top: 10px;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.admin-report-table th,
+.admin-report-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+
+.admin-report-table th {
+  background: #0ea5e9;
+  color: white;
+  font-weight: bold;
+}
+
+.admin-report-table tr:hover {
+  background-color: #f0f9ff;
+}
+
+.admin-report-table td:last-child {
+  text-align: center;
+}
+
+/* Delete Button */
+button {
+  background-color: #ff5252;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #ff1744;
+}

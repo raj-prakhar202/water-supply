@@ -1,0 +1,38 @@
+{
+  "home": "होम",
+  "Login": "लॉगिन",
+  "Register": "पंजीकरण",
+
+  "forgotPassword": {
+    "title": "पासवर्ड भूल गए",
+    "emailPlaceholder": "अपना पंजीकृत ईमेल दर्ज करें",
+    "newPasswordPlaceholder": "नया पासवर्ड (6-8 अक्षर)",
+    "confirmPasswordPlaceholder": "नया पासवर्ड पुनः दर्ज करें",
+    "updatePassword": "पासवर्ड अपडेट करें",
+    "passwordsMismatch": "❌ पासवर्ड मेल नहीं खाते",
+    "passwordLengthError": "❌ पासवर्ड 6 से 8 अक्षरों के बीच होना चाहिए",
+    "resetFailed": "❌ पासवर्ड रीसेट असफल रहा",
+    "serverError": "❌ सर्वर त्रुटि"
+  },
+  "register": {
+    "title": "पंजीकरण करें",
+    "namePlaceholder": "आपका नाम",
+    "emailPlaceholder": "ईमेल पता",
+    "passwordPlaceholder": "पासवर्ड (6-8 अक्षर)",
+    "confirmPasswordPlaceholder": "पासवर्ड की पुष्टि करें",
+    "selectRole": "भूमिका चुनें:",
+    "user": "उपयोगकर्ता",
+    "admin": "प्रशासक",
+    "button": "पंजीकरण करें"
+  },
+  "errors": {
+    "passwordMismatch": "❌ पासवर्ड मेल नहीं खाते",
+    "passwordTooShort": "❌ पासवर्ड कम से कम 6 अक्षर लंबा होना चाहिए",
+    "passwordTooLong": "❌ पासवर्ड 8 अक्षरों से अधिक नहीं होना चाहिए",
+    "registrationFailed": "❌ पंजीकरण असफल",
+    "serverError": "सर्वर त्रुटि: "
+  },
+  "success": {
+    "registered": "✅ सफलतापूर्वक पंजीकृत!"
+  }
+}

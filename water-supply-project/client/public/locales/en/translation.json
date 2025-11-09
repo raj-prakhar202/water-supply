@@ -1,0 +1,38 @@
+{
+  "home": "Home",
+  "Login": "Login",
+  "Register": "Register",
+
+  "forgotPassword": {
+    "title": "Forgot Password",
+    "emailPlaceholder": "Enter your registered email",
+    "newPasswordPlaceholder": "New Password (6-8 characters)",
+    "confirmPasswordPlaceholder": "Confirm New Password",
+    "updatePassword": "Update Password",
+    "passwordsMismatch": "❌ Passwords do not match",
+    "passwordLengthError": "❌ Password must be between 6 and 8 characters",
+    "resetFailed": "❌ Failed to reset password",
+    "serverError": "❌ Server error"
+  },
+  "register": {
+    "title": "Register",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Email Address",
+    "passwordPlaceholder": "Password (6-8 characters)",
+    "confirmPasswordPlaceholder": "Confirm Password",
+    "selectRole": "Select Role:",
+    "user": "User",
+    "admin": "Admin",
+    "button": "Register"
+  },
+  "errors": {
+    "passwordMismatch": "❌ Passwords do not match",
+    "passwordTooShort": "❌ Password must be at least 6 characters long",
+    "passwordTooLong": "❌ Password should not be more than 8 characters",
+    "registrationFailed": "❌ Registration failed",
+    "serverError": "Server Error: "
+  },
+  "success": {
+    "registered": "✅ Registered Successfully!"
+  }
+}

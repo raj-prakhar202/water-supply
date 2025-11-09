@@ -1,0 +1,20 @@
+.accordion-item {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.accordion-question {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.accordion-answer {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #e0e0e0;
+}
